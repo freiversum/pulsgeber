@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/linuxundich/pulsgeber/releases/latest"><strong>Download ZIP</strong></a>
+  <a href="https://github.com/freiversum/pulsgeber/releases/latest"><strong>Download ZIP</strong></a>
   &nbsp;·&nbsp; GNOME Extensions: planned &nbsp;·&nbsp;
   <a href="https://linuxundich.de/en/projects/pulsgeber/">Project page</a>
   &nbsp;·&nbsp;
@@ -137,7 +137,7 @@ of your desktop.
 Pulsgeber needs GNOME 50 or 51 and the TUXEDO Control Center with its service
 `tccd` (package `tuxedo-control-center`, included in TUXEDO OS).
 
-1. Download `pulsgeber@linuxundich.de.shell-extension.zip` from the [latest release](https://github.com/linuxundich/pulsgeber/releases/latest).
+1. Download `pulsgeber@linuxundich.de.shell-extension.zip` from the [latest release](https://github.com/freiversum/pulsgeber/releases/latest).
 2. Install it:
 
 ```sh
@@ -182,7 +182,7 @@ No. Without `tccd` there are no profiles to switch.
 
 No. It is an unofficial community project, not affiliated with TUXEDO
 Computers. TUXEDO provides no support for it; please report problems
-[here](https://github.com/linuxundich/pulsgeber/issues).
+[here](https://github.com/freiversum/pulsgeber/issues).
 
 </details>
 
@@ -201,7 +201,7 @@ every message.
 - [Project page on linuxundich.de](https://linuxundich.de/en/projects/pulsgeber/): details, background and news
 - [Technical notes](docs/TECHNICAL.md): `tccd`, the TCC tray, power-profiles-daemon, building from source
 - [Changelog](CHANGELOG.md)
-- Found a bug or want to translate Pulsgeber? [Open an issue](https://github.com/linuxundich/pulsgeber/issues) or add a po file in [po/](po/)
+- Found a bug or want to translate Pulsgeber? [Open an issue](https://github.com/freiversum/pulsgeber/issues) or add a po file in [po/](po/)
 
 The German word *Pulsgeber* means pulse generator, the device that sets the
 clock: a nod to CPU clock speeds, and to the profiles setting the pace of the

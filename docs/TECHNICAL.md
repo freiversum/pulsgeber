@@ -104,7 +104,7 @@ sudo systemctl unmask power-profiles-daemon.service && sudo systemctl start powe
 ## Building from source
 
 ```bash
-git clone https://github.com/linuxundich/pulsgeber.git && cd pulsgeber && make install
+git clone https://github.com/freiversum/pulsgeber.git && cd pulsgeber && make install
 ```
 
 On Wayland, GNOME Shell only picks up new extensions after logging in again,

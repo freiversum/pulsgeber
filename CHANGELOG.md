@@ -11,6 +11,7 @@ fixes on top of it. The version lives in `version-name` in
 ## [Unreleased]
 
 ### Changed
+- The repository moved to the freiversum organization: https://github.com/freiversum/pulsgeber. Old `github.com/linuxundich/pulsgeber` links and clone URLs redirect.
 - README restructured: feature grid, screenshots beside the text, facts at a glance.
 
 ## [0.6.0] - 2026-11-08
